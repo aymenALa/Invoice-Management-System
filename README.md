@@ -11,7 +11,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat-square&logo=postgresql)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-> **Interactive Portfolio Demo:** *(Vercel production URL will be linked here after deployment)*  
+> **Interactive Portfolio Demo:** [https://invoice-management-system-ten-sandy.vercel.app/](https://invoice-management-system-ten-sandy.vercel.app/)  
 > **Source Repository:** [https://github.com/aymenALa/Invoice-Management-System](https://github.com/aymenALa/Invoice-Management-System)
 
 ---
